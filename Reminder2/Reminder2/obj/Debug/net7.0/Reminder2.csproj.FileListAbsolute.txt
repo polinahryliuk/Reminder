@@ -1,0 +1,15 @@
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/bin/Debug/net7.0/Reminder2
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/bin/Debug/net7.0/Reminder2.deps.json
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/bin/Debug/net7.0/Reminder2.runtimeconfig.json
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/bin/Debug/net7.0/Reminder2.dll
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/bin/Debug/net7.0/Reminder2.pdb
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/obj/Debug/net7.0/Reminder2.csproj.AssemblyReference.cache
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/obj/Debug/net7.0/Reminder2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/obj/Debug/net7.0/Reminder2.AssemblyInfoInputs.cache
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/obj/Debug/net7.0/Reminder2.AssemblyInfo.cs
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/obj/Debug/net7.0/Reminder2.csproj.CoreCompileInputs.cache
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/obj/Debug/net7.0/Reminder2.dll
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/obj/Debug/net7.0/refint/Reminder2.dll
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/obj/Debug/net7.0/Reminder2.pdb
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/obj/Debug/net7.0/Reminder2.genruntimeconfig.cache
+/Users/polinahtryliuk/Library/CloudStorage/OneDrive-AtlanticTU/Year2/Reminder2/Reminder2/obj/Debug/net7.0/ref/Reminder2.dll
